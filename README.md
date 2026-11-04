@@ -21,7 +21,7 @@ A personal finance and expense tracker built with Laravel. Fortuna records every
 
 ## 🛠 Built with
 
-- PHP 8.3 or newer on Laravel 13
+- PHP 8.4.1 or newer on Laravel 13
 - Blade templates and Tailwind CSS
 - ApexCharts for the dashboard and report charts
 - barryvdh/laravel-dompdf for the monthly summary PDF
@@ -32,7 +32,7 @@ A personal finance and expense tracker built with Laravel. Fortuna records every
 
 ## 🚀 Getting started
 
-You need PHP 8.3 or newer with the `pdo_sqlite` extension, Composer, and Node.js with npm.
+You need PHP 8.4.1 or newer with the `pdo_sqlite` extension, Composer, and Node.js with npm.
 
 ```bash
 # PHP and JavaScript dependencies
